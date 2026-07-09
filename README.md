@@ -3,6 +3,10 @@
 
 A Python-based application that scans local folders, reads multiple file types, detects sensitive information, classifies files based on predefined security rules, calculates a risk score, and exports the results into a CSV report.
 
+## Screenshot
+
+![Dashboard Screenshot](images/dashboard.png)
+
 ## Features
 
 - Scan files from any selected folder
